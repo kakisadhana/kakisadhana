@@ -30,4 +30,6 @@ Python scripts that build SolidWorks models through its API:
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/
+sadhana-kaki-5a1683388
+)
